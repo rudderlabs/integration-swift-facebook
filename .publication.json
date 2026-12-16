@@ -69,7 +69,7 @@
   "fileHashes": {
     ".github/CODEOWNERS": "b6186d483919a45be6dd29537a58adc1a5a34338ab74fcf6e9985506c18eb025",
     ".gitignore": "6c3f21e0d020c2a3887f176d7d69e0e6456e31888e053bf9dd5d1c5c78972aeb",
-    "CHANGELOG.md": "5ff66597f4a29528d2bb97ee075253904db7e0c99d2f683a220b5a71d7490029",
+    "CHANGELOG.md": "34ac7b827463d5015e0081ddaa437ad975a02de0eda2aa7bd3283de4eff207fb",
     "CONTRIBUTING.md": "16cc37a206bc8ff87fd01913e4f94e45c254beb5b3b3602e791a8ee0014f87ae",
     "LICENSE": "130c075edb106634e90df2eb62cba8f7a3cb2c0e8ccec39cb168fc649684205d",
     "Package.swift": "6d6519abd5aba92042c5a0d3b60532efef6f4ecae0f489ef61689f07a30e0b06",
@@ -77,9 +77,9 @@
     "Sources/RudderIntegrationFacebook/FacebookAppEventsAdapter.swift": "78742ff139210297caa99a7ef079134c384051aa8b52e6cba15db050c728dcba",
     "Sources/RudderIntegrationFacebook/FacebookIntegration.swift": "29efed76a92eda281df6ba18746bc5ab05eef99b7f32faedbb0f905d7561e868",
     "Sources/RudderIntegrationFacebook/FacebookSettingsAdapter.swift": "4cd3f9bc49acb24821abf881cc2b9136634d24d9272182d8e016f63b5c7c21fb",
-    "Sources/RudderIntegrationFacebook/ObjCFacebookIntegration.swift": "54916aeaaa92ddc03759c686414814c7e4d9ac2917be559981f92917e7cc6022",
-    "Sources/RudderIntegrationFacebook/Version.swift": "d6452d525f791548fbc4d29ab08ef54f0b7f1d14a0e77c1043fd3721109253a8",
-    "VERSION": "06e3fe4a7a1884d20d81cc7065ca8cfd4c394ec602c4d180ddc39bbd4f7da521"
+    "Sources/RudderIntegrationFacebook/ObjCFacebookIntegration.swift": "a17b8751f1ab8bf982175aa2782cf6a5c3e1bc4b5871411194119b17d2d6416e",
+    "Sources/RudderIntegrationFacebook/Version.swift": "007c7ee220fc1e9375d3abca7428162d739274ce17e1aab063ab5843326e59bb",
+    "VERSION": "3fc0bf8d7ddbfe77eb4074c0b03d6567d7874a25ea4144aadea6686fcd5f6feb"
   },
   "package": "facebook",
   "policies": {
@@ -89,11 +89,11 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "1203e393f495a9b04d85b3bd40f155af088baaed",
+  "sourceCommit": "9deaed82a759fc17802a268d07551fde5fefd4b4",
   "sourceRepository": "rudderlabs/rudder-monorepo-swift",
   "targetClosure": [
     "RudderStackAnalytics",
     "RudderIntegrationFacebook"
   ],
-  "version": "3.0.1"
+  "version": "3.0.2"
 }
